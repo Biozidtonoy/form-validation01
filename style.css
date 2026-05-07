@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --primary-color : tomato;
+    --text-color : #333333;
+
+    --space-sm : 8px;
+    --space-md : 16px;
+    --space-lg : 32px;
+
+    --radius-md : 10px;
+
+    --font-main : 'Mulish', sans-serif;
+    --btn-font : 'Montserrat', sans-serif;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* gap: 10px; */
+    min-height: 100vh;
+}
+.reg-container{
+    width: 500px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    border-radius: var(--radius-md);
+}
+.header{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 0 var(--space-sm);
+
+}
+.reg-form{
+    font-family: var(--font-main);
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: var(--space-sm) ;
+}
+.reg-form label{
+    font-weight: 600;
+}
+.reg-form input{
+    width: 100%;
+    padding: var(--space-md) var(--space-sm);
+    border-radius: var(--radius-md);
+    border: 2px solid #f0f0f0;
+}
+
+.reg-form input:focus{
+    outline: 0;
+    border-color: #777;
+}
+
+.reg-form.success input{
+    border-color: green;
+}
+
+.reg-form.error input{
+    border-color: red;
+}
+
+.check-list{
+    position: relative;
+}
+.check-list span{
+    position: absolute;
+    right: -330%;
+    top: -50px;
+    visibility: hidden;   
+}
+.check-list small{
+    visibility: hidden;
+}
+
+.check-list span.mdi-check-circle{
+    color: green;
+    visibility: visible;
+}
+
+.check-list span.mdi-alert-circle{
+    color: red;
+    visibility : visible;
+}
+
+
+#submit{
+    width: 85%;
+    display: block;
+    font-family: var(--btn-font);
+    padding: var(--space-md);
+    margin: var(--space-lg);
+    border-radius: var(--radius-md);
+    border: none;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    font-size: 1.2rem;
+    font-weight: 600;
+    background-color: var(--primary-color);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+#submit:hover{
+    border: 2px solid var(--primary-color);
+    background: none;
+    color: #333333;
+}
+@media(max-width : 768px){
+    .reg-form{
+        font-size: 1rem;
+    }                   
+    .reg-container{
+        max-width: 400px;
+    }
+    .check-list span{
+    position: absolute;
+    right: -300%;
+    top: -38px;   
+    }
+}
+@media(max-width : 425px){
+    .reg-form{
+        font-size: 1rem;
+    }
+    .reg-container{
+        max-width: 300px;
+    }
+    #submit{
+        width: 80%;
+        padding: var(--space-sm) ;
+    }
+    .check-list span{
+    position: absolute;
+    right: -200%;
+    top: -38px;   
+    }
+}

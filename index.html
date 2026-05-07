@@ -4,10 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    <title>Registration Form</title>
 </head>
 <body>
-    
+    <div class="container">
+        <div class="reg-container">
+            <div class="header">
+                <h1>Registration form</h1>
+            </div>
+                <form class="reg-form" autocomplete="off">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your name" autocomplete="off">
+                    <div class="check-list">
+                        <span class="mdi mdi-check-circle"></span>
+                        <span class="mdi mdi-alert-circle"></span>
+                        <small>Error massage</small>
+                    </div>
+
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" autocomplete="off">
+                    <div class="check-list">
+                        <span class="mdi mdi-check-circle"></span>
+                        <span class="mdi mdi-alert-circle"></span>
+                        <small>Error massage</small>
+                    </div>
+
+                    <label for="phone-no">Phone No</label>
+                    <input type="number" name="phone-no" id="phone-no" placeholder="Enter your number" autocomplete="off">
+                    <div class="check-list">
+                        <span class="mdi mdi-check-circle"></span>
+                        <span class="mdi mdi-alert-circle"></span>
+                        <small>Error massage</small>
+                    </div>
+
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" placeholder="Enter Your Password" autocomplete="new-password">
+                    <div class="check-list">
+                        <span class="mdi mdi-check-circle"></span>
+                        <span class="mdi mdi-alert-circle"></span>
+                        <small>Error massage</small>
+                    </div>
+
+                    <label for="confirm-pass">Confirm Password</label>
+                    <input type="password" name="confirm-pass" id="confirm-pass" placeholder="Confirm your password" autocomplete="off">
+                    <div class="check-list">
+                        <span class="mdi mdi-check-circle"></span>
+                        <span class="mdi mdi-alert-circle"></span>
+                        <small>Error massage</small>
+                    </div>
+                    <button id="submit" type="submit">Submit</button>
+                </form>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
